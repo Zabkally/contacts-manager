@@ -5,6 +5,7 @@ import Register from "./pages/Register";
 import Contacts from "./pages/Contacts";
 import ResetPassword from "./pages/ResetPassword";
 import Protected from "./pages/Protected";
+import Footer from "./components/Footer";
 
 const App = () => {
   return (
@@ -22,6 +23,7 @@ const App = () => {
           }
         />
       </Routes>
+      <Footer />
     </div>
   );
 };
